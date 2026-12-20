@@ -1,4 +1,6 @@
-I love C
-I love asm
-I love embedded
-I love low-level
+はじめまして、panda（Elouann）です。
+42の学生です。フランス語と英語が話せて、日本語・中国語・韓国語を勉強中です。
+
+フルスタックのWebエンジニアです。DevSecOps、組み込み、低レイヤープログラミングを勉強しています。
+
+Discord：@pandawou（気軽にフレンド申請してください！）
